@@ -1,0 +1,1 @@
+{"name":"paper-cut-server","private":true,"type":"module","scripts":{"start":"node --env-file-if-exists=.env src/app.js","test":"node --test"},"dependencies":{"express":"5.1.0","mysql2":"3.14.5"}}
